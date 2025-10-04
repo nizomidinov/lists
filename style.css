@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(174, 241, 241);
+}
+div{
+    background-color: aliceblue;
+    width: 500px;
+    margin: auto;
+    padding: 20px;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.13);
+}
+h1{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+p{
+    text-align: right;
+}
