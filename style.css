@@ -10,10 +10,22 @@ div{
 }
 h1{
     text-align: center;
+    font-family: sans-serif;
 }
 h2{
     text-align: center;
+    font-family: sans-serif;
 }
 p{
     text-align: right;
+}
+.french{
+    text-decoration: underline;
+    list-style-type: circle;
+}
+#nosov{
+    font-style: italic;
+}
+li{
+    margin-bottom: 10px;
 }
